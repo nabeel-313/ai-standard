@@ -1,0 +1,10 @@
+{
+  "name": "ai-standard",
+  "displayName": "AI Engineering Standard",
+  "version": "1.0.0",
+  "description": "Full-stack AI engineering standard: 13 workflow skills, 13 path-scoped rule sets, 2 review subagents and a terse output style. For LLM/RAG/agentic services, FastAPI backends, ML pipelines and their deployment path.",
+  "author": { "name": "Nabeel Ahmed", "url": "https://github.com/nabeel-313" },
+  "repository": "https://github.com/nabeel-313/ai-standard",
+  "license": "MIT",
+  "keywords": ["ai", "llm", "rag", "agents", "fastapi", "python", "mlops", "standards", "code-review"]
+}

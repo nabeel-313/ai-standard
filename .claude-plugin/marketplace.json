@@ -1,0 +1,14 @@
+{
+  "name": "nabeel-standards",
+  "description": "Engineering standards for production AI systems.",
+  "owner": { "name": "Nabeel Ahmed", "url": "https://github.com/nabeel-313" },
+  "plugins": [
+    {
+      "name": "ai-standard",
+      "source": "./",
+      "description": "Full-stack AI engineering standard: workflow skills, path-scoped rules, review subagents.",
+      "category": "workflow",
+      "tags": ["ai", "llm", "rag", "python", "standards"]
+    }
+  ]
+}
