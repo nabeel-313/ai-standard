@@ -1,0 +1,6 @@
+# Keep LF in the repository for every text file, whatever the contributor's OS.
+# Matters because this repo is consumed on macOS and Linux, and ships a Python
+# installer plus rules that discuss shell scripts.
+* text=auto eol=lf
+*.png binary
+*.jpg binary
